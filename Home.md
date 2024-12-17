@@ -1,5 +1,12 @@
-# Bríana Walsh
-## Portfolio
+# Table of Contents
+1. [Bríana Walsh Portfolio](#Bríana-Walsh-Portfolio)
+2. [Professional Summary](#professional-summary)
+3. [Courses and Certifications](#courses-and-certifications)
+4. [Skills](#skills)
+5. [Contact Details](#contact-details)
+
+# Bríana Walsh Portfolio
+## Professional Summary
 Trained as a proofreader and editor, I wanted to challenge myself with technical writing. I earned a first class honours Graduate Certificate in Technical Writing from the University of Limerick. Since then I have worked as a User Experience Writer in fintech and marketing tech. I am currently the Senior UX Writer at Social Discovery Group in the entertainment industry.
 
 ### Courses and Certifications
