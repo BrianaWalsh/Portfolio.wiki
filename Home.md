@@ -36,3 +36,5 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 | | Slack | Teamwork | Localization | 
 | | Trello
 
+# Contact Details
+[briana.walsh09@gmail.com](mailto:briana.walsh09@gmail.com)
