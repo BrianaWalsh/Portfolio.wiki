@@ -16,3 +16,23 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 
 **Udemy**
 * Git and GitHub for Writers
+
+### Skills
+
+| Writing | Software | Professional Experience | Technical Communication | Other |
+| --- | --- | --- | --- | --- |
+| Academic writing | Canva | Agile | A/B testing | Communication | 
+| Proofreading | Figma | Analytics | Content Audit | Critical thinking |
+| Copyediting | GitHub | B2B/B2C | Content design | Mentoring |
+| Web Content | CSS | Decision-making | Content strategy | Organization |
+| Consistency | HTML | Ecommerce | Documentation | Problem-solving |
+| Copywriting | XML | Fintech | Information Architecture | Self-learning |
+| Plain English | Markdown | Marketing tech | Microcopy | Time management |
+| Style Guides | Generative AI | Presentations | User Experience Design | Self-motivation |
+| Voice and Tone | Confluence | Prioritization | User Guides | Visual critique |
+| | Google Suite | Remote Work | Content Development |
+| | Jira | SaaS | Human-computer interaction |
+| | Microsoft Office | Subject Matter Experts | Internal documentation |
+| | Slack | Teamwork | Localization | 
+| | Trello
+
