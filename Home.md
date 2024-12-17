@@ -15,7 +15,7 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 * Copyediting 1: Introduction 
 
 **Udemy**
-* Git and GitHub for Writers
+* [Git and GitHub for Writers](https://github.com/BrianaWalsh/Portfolio/blob/main/Git%20and%20GitHub%20for%20Writers.pdf)
 
 ### Skills
 
