@@ -12,7 +12,7 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 * [Proofreading 1: Introduction](https://github.com/BrianaWalsh/Portfolio/blob/main/P1_%20Introduction%20to%20proofreading%20Certificate.pdf) 
 * [Proofreading 2: Headway](https://github.com/BrianaWalsh/Portfolio/blob/main/P2_%20Proofreading%20Progress.pdf) 
 * [Proofreading 3: Progress](https://github.com/BrianaWalsh/Portfolio/blob/main/p3%20cert_C20150915094006-037042555.pdf) 
-* Copyediting 1: Introduction 
+* [Copyediting 1: Introduction](https://github.com/BrianaWalsh/Portfolio/blob/main/CompletionCertificate_C20150529120339-643017241.pdf) 
 
 **Udemy**
 * [Git and GitHub for Writers](https://github.com/BrianaWalsh/Portfolio/blob/main/Git%20and%20GitHub%20for%20Writers.pdf)
