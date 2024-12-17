@@ -10,7 +10,7 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 
 **Chartered Institute of Editors and Proofreaders**
 * [Proofreading 1: Introduction](https://github.com/BrianaWalsh/Portfolio/blob/main/P1_%20Introduction%20to%20proofreading%20Certificate.pdf) 
-* Proofreading 2: Headway 
+* [Proofreading 2: Headway](https://github.com/BrianaWalsh/Portfolio/blob/main/P2_%20Proofreading%20Progress.pdf) 
 * Proofreading 3: Progress 
 * Copyediting 1: Introduction 
 
