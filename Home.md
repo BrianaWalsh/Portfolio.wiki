@@ -9,7 +9,7 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 * [User Experience: The Beginner's Guide](https://www.interaction-design.org/members/briana-walsh/certificate/course/4a2f2def-5ee1-43a3-a4e1-e2d3f5f6722a)
 
 **Chartered Institute of Editors and Proofreaders**
-* Proofreading 1: Introduction 
+* [Proofreading 1: Introduction](https://github.com/BrianaWalsh/Portfolio/blob/main/P1_%20Introduction%20to%20proofreading%20Certificate.pdf) 
 * Proofreading 2: Headway 
 * Proofreading 3: Progress 
 * Copyediting 1: Introduction 
