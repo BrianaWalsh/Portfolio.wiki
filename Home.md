@@ -4,9 +4,9 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 
 ### Courses and Certifications
 **The Interaction Design Foundation**
-* Service Design: How to Design Integrated Service Experiences
-* Design Thinking: The Ultimate Guide
-* User Experience: The Beginner's Guide
+* [Service Design: How to Design Integrated Service Experiences](https://www.interaction-design.org/members/briana-walsh/certificate/course/152536b6-c6d6-4f6c-a416-7e251d6b3cb8)
+* [Design Thinking: The Ultimate Guide](https://www.interaction-design.org/members/briana-walsh/certificate/course/789adc7e-e914-4b6c-a400-1b53883761f5)
+* [User Experience: The Beginner's Guide](https://www.interaction-design.org/members/briana-walsh/certificate/course/4a2f2def-5ee1-43a3-a4e1-e2d3f5f6722a)
 
 **Chartered Institute of Editors and Proofreaders**
 * Proofreading 1: Introduction 
