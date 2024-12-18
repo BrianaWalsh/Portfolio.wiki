@@ -49,7 +49,7 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 This shows that I can link a YouTube video in GitHub and use HTML.
 <div align="left">
 <a href="https://www.youtube.com/watch?v=h4Bq69HfR0Y">
-<img src="https://img.youtube.com/vi/h4Bq69HfR0Y.jpg"style="width:100%;">
+<img src="https://img.youtube.com/vi/h4Bq69HfR0Y.jpg" style="width:100%;">
 </a>
 </div>
 
