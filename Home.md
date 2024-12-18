@@ -46,7 +46,7 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 | | Trello
 
 ## YouTube Video Link
-This shows that I can link a YouTube video in GitHub and use HTML.
+This shows that I can link a YouTube video in GitHub and use HTML. Enjoy this music video of _Jungle Boogie_ from The Muppets.
 <div align="left">
 <a href="https://www.youtube.com/watch?v=h4Bq69HfR0Y">
 <img src="https://img.youtube.com/vi/h4Bq69HfR0Y/0.jpg" style="width:100%;">
