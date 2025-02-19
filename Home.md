@@ -55,6 +55,6 @@ This shows that I can link a YouTube video in GitHub and use HTML. Enjoy this mu
 </div>
 
 # Contact Details
-[briana.walsh09@gmail.com](mailto:briana.walsh09@gmail.com)
-[Linked In Profile](https://www.linkedin.com/in/br%C3%ADana-walsh-96178039/)
+[briana.walsh09@gmail.com](mailto:briana.walsh09@gmail.com) | 
+[Linked In Profile](https://www.linkedin.com/in/br%C3%ADana-walsh-96178039/) | 
 [Google Sites Portfolio](https://sites.google.com/view/briana-walsh/home)
