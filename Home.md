@@ -3,7 +3,9 @@
 2. [Professional Summary](#professional-summary)
 3. [Courses and Certifications](#courses-and-certifications)
 4. [Skills](#skills)
-5. [Contact Details](#contact-details)
+5. [YouTube Link](##YouTube-Video-Link)
+6. [Infographic](#Infographic)
+7. [Contact Details](#contact-details)
 
 # Bríana Walsh Portfolio 
 ![Profile picture of Bríana Walsh](https://github.com/BrianaWalsh/Portfolio/blob/main/profile%20pic.jpg)
