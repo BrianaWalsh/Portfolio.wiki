@@ -8,7 +8,7 @@
 # Bríana Walsh Portfolio 
 ![Profile picture of Bríana Walsh](https://github.com/BrianaWalsh/Portfolio/blob/main/profile%20pic.jpg)
 ## Professional Summary
-Trained as a proofreader and editor, I wanted to challenge myself with technical writing. I earned a first class honours Graduate Certificate in Technical Writing from the University of Limerick. Since then I have worked as a User Experience Writer in fintech and marketing tech. I am currently the Senior UX Writer at Social Discovery Group in the entertainment industry.
+Trained as a proofreader and editor, I wanted to challenge myself with technical writing. I earned a first class honours Graduate Certificate in Technical Writing from the University of Limerick. Since then I have worked as a User Experience Writer in fintech and marketing tech.
 
 
 ### Courses and Certifications
@@ -57,3 +57,4 @@ This shows that I can link a YouTube video in GitHub and use HTML. Enjoy this mu
 # Contact Details
 [briana.walsh09@gmail.com](mailto:briana.walsh09@gmail.com)
 [Linked In Profile](https://www.linkedin.com/in/br%C3%ADana-walsh-96178039/)
+[Google Sites Portfolio](https://sites.google.com/view/briana-walsh/home)
