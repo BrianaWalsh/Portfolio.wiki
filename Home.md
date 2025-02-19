@@ -56,6 +56,7 @@ This shows that I can link a YouTube video in GitHub and use HTML. Enjoy this mu
 
 # Infographic
 I created this infographic in Canva to highlight my core approach to content design, user experience writing, and technical writing.
+
 ![4 Cs of Content Design Infographic](https://github.com/BrianaWalsh/Portfolio/blob/main/Blue%20and%20White%20Modern%204%20Investment%20Tips%20for%20Young%20People%20Infographic.jpg)
 
 # Contact Details
