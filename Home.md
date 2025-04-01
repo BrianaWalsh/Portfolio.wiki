@@ -45,8 +45,8 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 | | Google Suite | Remote Work | Content Development |
 | | Jira | SaaS | Human-computer interaction |
 | | Microsoft Office | Subject Matter Experts | Internal documentation |
-| | Slack | Teamwork | Localization | 
-| | Trello
+| | Slack | Teamwork | Localization | API Documentation |
+| | Trello | MadCap Flare |
 
 ## YouTube Video Link
 This shows that I can link a YouTube video in GitHub and use HTML. Enjoy this music video of _Jungle Boogie_ from The Muppets.
