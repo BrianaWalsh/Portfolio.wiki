@@ -42,10 +42,10 @@ Trained as a proofreader and editor, I wanted to challenge myself with technical
 | Plain English | Markdown | Marketing tech | Microcopy | Time management |
 | Style Guides | Generative AI | Presentations | User Experience Design | Self-motivation |
 | Voice and Tone | Confluence | Prioritization | User Guides | Visual critique |
-| | Google Suite | Remote Work | Content Development |
+| | Google Suite | Remote Work | Content Development | API Documentation |
 | | Jira | SaaS | Human-computer interaction |
 | | Microsoft Office | Subject Matter Experts | Internal documentation |
-| | Slack | Teamwork | Localization | API Documentation |
+| | Slack | Teamwork | Localization |
 | | Trello | MadCap Flare |
 
 ## YouTube Video Link
