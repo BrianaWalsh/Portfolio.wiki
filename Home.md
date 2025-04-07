@@ -10,8 +10,7 @@
 # Bríana Walsh Portfolio 
 ![Profile picture of Bríana Walsh](https://github.com/BrianaWalsh/Portfolio/blob/main/profile%20pic.jpg)
 ## Professional Summary
-Trained as a proofreader and editor, I wanted to challenge myself with technical writing. I earned a first class honours Graduate Certificate in Technical Writing from the University of Limerick. Since then I have worked as a User Experience Writer in fintech and marketing tech. Have a look at my detailed portfolio for examples of my product work.
-
+Trained as a proofreader and editor, I wanted to challenge myself with technical writing. I earned a first class honours Graduate Certificate in Technical Writing from the University of Limerick. Since then I have worked as a User Experience Writer in fintech and marketing tech. 
 
 ### Courses and Certifications
 **The Interaction Design Foundation**
